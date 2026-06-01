@@ -21,7 +21,7 @@ pwd for verify
 #Create three empty files named report1.txt, report2.txt, and report3.txt in the
 project_files directory.
 ```
-cd /home/amitesh/project_files
+cd /home/ankit/project_files
 touch report1.txt report2.txt report3.txt
 ```
 #Use the cat command to create a new file named notes.txt and add some text content to it.
@@ -64,5 +64,5 @@ ls -rtl
 ```
 #Display the content of calendar file on the screen.
 ```
-cat /home/amitesh/location/training/linux/commands/calendar
+cat /home/ankit/location/training/linux/commands/calendar
 ```
