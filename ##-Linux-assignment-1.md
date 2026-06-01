@@ -32,11 +32,11 @@ cat > notes.txt (using this command we can write text)
 ```
 cal 2026
 ```
-#Display the calendar for the month of October 2025
+#Display the calendar for the month of October 2025.
 ```
 cal 10 2026
 ```
-#Show the current date and time in your terminal
+#Show the current date and time in your terminal.
 ```
 date
 ```
@@ -50,7 +50,7 @@ single command.
 mkdir -p /home/ankit/location/training/linux/commands
 ```
 #Create a file calendar inside commands location, which should contain calendar of
-2030
+2030.
 ```
 cal 2030 > /home/ankit/location/training/linux/commands/calendar
 ```
